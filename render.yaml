@@ -1,9 +1,8 @@
-
 services:
   - type: web
     name: krikbuzz-live
     runtime: node
-    plan: starter
+    plan: free
     buildCommand: npm install && npm run build
     startCommand: npm start
     healthCheckPath: /api/health
@@ -17,14 +16,5 @@ services:
         value: Match Admin
       - key: ADMIN_PASSWORD
         sync: false
-      - key: JWT_SECRET
-        generateValue: true
-      - key: DB_PATH
-        value: /opt/render/project/src/data/krikbuzz.db
       - key: GROQ_API_KEY
-        sync: false
-
-    disk:
-      name: krikbuzz-data
-      mountPath: /opt/render/project/src/data
-      sizeGB: 1
+        sync: falsegit add render.yaml
