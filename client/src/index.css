@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Carried over from the supplied Stitch export. */
+[hidden] {
+  display: none !important;
+}
+
+.paper-grain {
+  background-image: radial-gradient(rgba(20, 24, 20, 0.045) 1px, transparent 0);
+  background-size: 14px 14px;
+}
+
+@keyframes scoreReveal {
+  0% {
+    opacity: 0.3;
+    transform: translateY(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.score-reveal {
+  animation: scoreReveal 200ms ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse,
+  .score-reveal {
+    animation: none !important;
+  }
+}

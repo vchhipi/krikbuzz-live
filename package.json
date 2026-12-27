@@ -1,0 +1,35 @@
+{
+  "name": "krikbuzz-live",
+  "version": "0.1.0",
+  "description": "Live cricket match centre with realtime scores, predictions, chat and AI",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test tests/*.test.js",
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.2.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/forms": "^0.5.11",
+    "@vitejs/plugin-react": "^6.4.0",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.35",
+    "supertest": "^7.3.2",
+    "tailwindcss": "^3.4.19",
+    "vite": "^8.4.6"
+  }
+}
